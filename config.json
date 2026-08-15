@@ -1,0 +1,48 @@
+{
+    "_comentarios": {
+        "anos_analise": "O horizonte de tempo da pesquisa. Adicione ou remova anos para testes de robustez.",
+        "palavras_excluidas_setor": "Filtro populacional. Remove empresas com essas palavras no setor de atuacao.",
+        "max_workers_threads": "Paralelismo de rede (I/O). Quantidade de downloads simultaneos (ex: 5).",
+        "max_workers_processos": "Paralelismo de CPU. Quantidade de nucleos dedicados a limpeza (ex: 4).",
+        "timeout_requisicao": "Limite de tolerancia (em segundos) antes do sistema acionar a mecanica de Retry.",
+        "pausa_rate_limit_segundos": "Pausa etica entre as requisicoes para evitar bloqueio de IP.",
+        "diretorio_base_fre": "Bronze Layer: CSV de metadados e financas.",
+        "diretorio_docs_html": "Bronze Layer: Formularios brutos em HTML.",
+        "diretorio_docs_txt": "Silver Layer (Full): Textos integralmente sanitizados.",
+        "diretorio_docs_alvo": "Silver Layer (Targeted): Apenas as secoes filtradas pelas expressoes regulares.",
+        "regex_secoes_alvo": "Lista de padroes RegEx para capturar apenas secoes vitais do texto (ex: Controles Internos)."
+    },
+    "anos_analise": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+    ],
+    "palavras_excluidas_setor": [
+        "BANCO",
+        "FINANCEIR",
+        "SEGURO",
+        "PREVIDÊNCIA",
+        "ARRENDAMENTO",
+        "FACTORING",
+        "CORRETORA",
+        "VALORES MOBILIÁRIOS",
+        "TECNOLOGIA",
+        "SOFTWARE",
+        "INFORMÁTICA",
+        "COMPUTADOR",
+        "SISTEMAS"
+    ],
+    "max_workers_threads": 5,
+    "max_workers_processos": 4,
+    "timeout_requisicao": 20,
+    "pausa_rate_limit_segundos": 1,
+    "diretorio_base_fre": "dados_brutos/base_fre_cvm",
+    "diretorio_docs_html": "dados_brutos/documentos_fre_html",
+    "diretorio_docs_txt": "dados_preprocessados/documentos_fre_txt_integral",
+    "diretorio_docs_alvo": "dados_preprocessados/documentos_fre_direcionados",
+    "regex_secoes_alvo": [
+        "(?is)(?:fatores\\s+de\\s+risco|controles\\s+internos|compliance).*?(?=\\n\\d+\\.|\\Z)"
+    ]
+}
