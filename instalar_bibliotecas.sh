@@ -7,6 +7,11 @@
 
 echo "Iniciando a instalacao das bibliotecas necessarias para a pesquisa..."
 
+pip install --upgrade pip
+
+# 0. COMPILADOR RUST: Necessário para o TikToken
+curl --proto '=https' --tlsv1.3 -sSf https://sh.rustup.rs | sh
+
 # 1. PANDAS: O motor principal de analise de dados (Dataframes).
 # Utilizado no Script 1 (Extrator) para ler os arquivos CSV da CVM, aplicar 
 # filtros setoriais e cruzar os dados do FRE com as contas de faturamento da DFP.
