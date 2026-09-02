@@ -39,6 +39,11 @@ pip install lxml
 # É a espinha dorsal do nosso relatorio de viabilidade financeira e custos de IA.
 pip install tiktoken
 
+# 6. PLAYWRIGHT: headless browser para evadir WAF usando o motor chromium
+pip install playwright
+playwright install chromium
+playwright install-deps
+
 echo "=============================================================================="
 echo "Instalacao concluida! O ambiente de pesquisa esta 100% configurado."
 echo "Para executar os modulos, nao esqueca de dar permissao de execucao no Linux:"
